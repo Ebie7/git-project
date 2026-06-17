@@ -1,0 +1,17 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.div-1 {
+  padding: 20px;
+  background-color: green;
+}
+.div-2 {
+  padding: 20px;
+  background-color: red;
+}
+.div-3 {
+  padding: 20px;
+  background-color: blue;
+}
